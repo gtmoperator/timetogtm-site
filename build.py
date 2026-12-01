@@ -104,8 +104,15 @@ TEMPLATE = """<!doctype html>
 </html>
 """
 
-# Analytics: GoatCounter, added once the account exists. Leave empty until then.
-ANALYTICS = ""
+# Analytics: Google Analytics 4, account "TimeToGTM", property 504422523,
+# web stream "My website" (measurement ID G-H7K0J5JZT2). Added 2026-12-01.
+ANALYTICS = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-H7K0J5JZT2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-H7K0J5JZT2');
+</script>"""
 
 
 def esc(s):
